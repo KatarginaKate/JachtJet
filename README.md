@@ -68,6 +68,11 @@ To preview the production build locally:
 ```
 npm run preview
 ```
+
+### GitHub Pages
+
+The site is deployed automatically by GitHub Actions after a push to `main`.
+In the repository settings, select **Settings → Pages → GitHub Actions** as the build source.
 ---
 
 ## 📦 Project Overview
