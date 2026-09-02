@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+}
+
+.form-btn {
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .yachtjet-section {
+    margin-top: 40px;
+    margin-bottom: 40px;
+  }
+
+  .container.activities-container {
+    width: 100%;
+    max-width: 375px;
+    flex-direction: column;
+  }
+
+  .activities-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+    row-gap: 32px;
+    width: 100%;
+    flex: 0 0 auto;
+  }
+
+  .activities-list-item {
+    width: auto;
+  }
+
+  .activities-container > picture {
+    width: 100%;
+    flex: 0 0 auto;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1279px) {
+  .container.activities-container {
+    flex-direction: column;
+  }
+
+  .activities-container > .activities-list,
+  .activities-container > picture {
+    width: 100%;
+    flex: 0 0 auto;
+    min-width: 0;
+  }
+
+  .activities-container > picture img {
+    width: 100%;
+  }
+}

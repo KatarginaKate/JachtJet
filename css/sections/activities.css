@@ -1,0 +1,10 @@
+/* Activities section */
+.activities-container {
+  display: flex;
+  overflow: hidden;
+}
+
+.activities-list {
+  counter-reset: activity-counter;
+  display: flex;
+}

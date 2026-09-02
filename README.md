@@ -31,7 +31,8 @@ The project focuses on clean UI, modern layout practices, and a smooth user expe
 
 - **HTML5**  
 - **CSS3 (Flexbox)**  
-- **JavaScript (ES6+)**   
+- **JavaScript (ES6+)**
+- **Vite**
 
 ---
 
@@ -47,13 +48,25 @@ The project focuses on clean UI, modern layout practices, and a smooth user expe
 ```
 git clone https://github.com/KatarginaKate/YachtJet.git
 cd YachtJet
+npm install
+```
 
 To run the project locally:
 
-1. Install the **Live Server** extension in VS Code  
-2. Right‑click `index.html`  
-3. Select **"Open with Live Server"**
+```
+npm run dev
+```
 
+For a production build:
+
+```
+npm run build
+```
+
+To preview the production build locally:
+
+```
+npm run preview
 ```
 ---
 
@@ -63,10 +76,36 @@ To run the project locally:
 ```
 YachtJet/
 │── css/
-│   ├── styles.css
+│   ├── base.css
+│   ├── header.css
+│   ├── main.css
+│   ├── responsive.css
+│   ├── section-spacing.css
+│   └── sections/
+│       ├── main.css
+│       ├── fleet.css
+│       ├── yachts.css
+│       ├── activities.css
+│       ├── rent.css
+│       ├── team.css
+│       ├── footer.css
+│       └── index.css
 │── images/
 │── js/
+│── main.js
 │── .gitignore
+│── html/
+│   ├── header.html
+│   ├── mobile-menu.html
+│   ├── hero.html
+│   ├── fleet.html
+│   ├── yachts.html
+│   ├── activities.html
+│   ├── rent.html
+│   ├── team.html
+│   └── footer.html
+│── package.json
+│── package-lock.json
 │── index.html
 │── README.md
 ```

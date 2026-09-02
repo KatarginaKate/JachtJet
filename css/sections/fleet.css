@@ -1,0 +1,13 @@
+/* YachtJet Fleet section */
+.yachtjet-section {
+  margin-left: auto;
+  margin-right: auto;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.yachtjet-info {
+  display: flex;
+  flex-direction: column;
+}

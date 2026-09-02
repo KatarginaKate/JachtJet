@@ -1,0 +1,14 @@
+/* Main section */
+.main-section {
+  position: relative;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.main-title,
+.main-descr {
+  margin-left: auto;
+  margin-right: auto;
+}

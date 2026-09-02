@@ -1,0 +1,21 @@
+<section id="rentyacht" class="section">
+  <div class="container rentyacht-container">
+    <picture>
+      <source srcset="./images/rentyacht.png 1x, ./images/rentyacht@2x.png 2x" media="(min-width: 1440px)" />
+      <source srcset="./images/rentyacht-desc1280.png 1x, ./images/rentyacht@2x-desc1280.png 2x" media="(min-width: 1280px)" />
+      <source srcset="./images/rentyacht-tab.png 1x, ./images/rentyacht@2x-tab.png 2x" media="(min-width: 768px)" />
+      <source srcset="./images/rentyacht-mob.png 1x, ./images/rentyacht@2x-mob.png 2x" media="(max-width: 767px)" />
+      <img src="./images/rentyacht-mob.png" alt="Rent a yacht" />
+    </picture>
+    <div class="form-container">
+      <h2 class="rentyacht-title">Rent a yacht now</h2>
+      <form class="rentyacht-form">
+        <label for="fullname"><input class="input-form" type="text" name="fullname" id="fullname" placeholder="Full name" required /></label>
+        <label for="email"><input class="input-form" type="email" name="email" id="email" placeholder="Email" required /></label>
+        <label for="phone"><input class="input-form" type="tel" name="phone" id="phone" placeholder="Phone number" required /></label>
+        <label for="comment"><textarea class="textarea-form" name="comment" id="comment" placeholder="Comment"></textarea></label>
+        <button class="form-btn" type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+</section>

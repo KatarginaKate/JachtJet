@@ -1,0 +1,13 @@
+/* Dream yacht section */
+.dreamyacht-container {
+  text-align: center;
+}
+
+.dreamyacht-list {
+  display: flex;
+  justify-content: center;
+}
+
+.dreamyacht-item img {
+  display: block;
+}

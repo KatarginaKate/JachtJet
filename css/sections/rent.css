@@ -1,0 +1,10 @@
+/* Rent a yacht section */
+.rentyacht-container {
+  display: flex;
+  overflow: hidden;
+}
+
+.rentyacht-form {
+  display: flex;
+  flex-direction: column;
+}
