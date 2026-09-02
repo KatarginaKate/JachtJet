@@ -30,7 +30,7 @@ The project focuses on clean UI, modern layout practices, and a smooth user expe
 ## 🛠 Tech Stack
 
 - **HTML5**  
-- **CSS3 (Flexbox)**  
+- **CSS3 (Flexbox / Grid)**  
 - **JavaScript (ES6+)**
 - **Vite**
 
@@ -77,7 +77,6 @@ npm run preview
 YachtJet/
 │── css/
 │   ├── base.css
-│   ├── header.css
 │   ├── main.css
 │   ├── responsive.css
 │   ├── section-spacing.css
@@ -88,6 +87,7 @@ YachtJet/
 │       ├── activities.css
 │       ├── rent.css
 │       ├── team.css
+│       ├── header.css
 │       ├── footer.css
 │       └── index.css
 │── images/
