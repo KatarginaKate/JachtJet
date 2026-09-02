@@ -1120,6 +1120,7 @@
   }
 
   .rentyacht-container picture {
+    border-radius: 24px;
     max-width: 704px;
     height: 534px;
     order: 1;
